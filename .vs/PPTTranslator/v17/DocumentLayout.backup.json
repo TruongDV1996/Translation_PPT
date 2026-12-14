@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|c:\\users\\ntq\\desktop\\ppttranslator\\ppttranslator\\ppttranslator\\core\\models\\translationserviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\models\\translationserviceresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\services\\deepltranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\services\\deepltranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\services\\openaitranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\services\\openaitranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\services\\translationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\services\\translationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\ppttranslator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\ppttranslator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\ppttranslator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\ppttranslator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\infrastructure\\powerpoint\\pptdocumentreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\infrastructure\\powerpoint\\pptdocumentreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\models\\translationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\models\\translationitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\ppttranslator.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\ppttranslator.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\infrastructure\\logging\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\infrastructure\\logging\\loggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\infrastructure\\configuration\\appconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\infrastructure\\configuration\\appconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\models\\translationprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\models\\translationprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\core\\services\\itranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\core\\services\\itranslationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\infrastructure\\powerpoint\\pptdocumentwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\infrastructure\\powerpoint\\pptdocumentwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\infrastructure\\configuration\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\infrastructure\\configuration\\configurationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\ppttranslator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8A746322-9EC3-4207-9319-BE2F16C7805D}|PPTTranslator\\PPTTranslator.csproj|solutionrelative:ppttranslator\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TranslationServiceResult.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationServiceResult.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Models\\TranslationServiceResult.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationServiceResult.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Models\\TranslationServiceResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T02:25:48.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TranslationItem.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationItem.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Models\\TranslationItem.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationItem.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Models\\TranslationItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:16:37.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TranslationProgress.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationProgress.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Models\\TranslationProgress.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Models\\TranslationProgress.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Models\\TranslationProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:16:38.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Configuration\\AppConfiguration.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Infrastructure\\Configuration\\AppConfiguration.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Configuration\\AppConfiguration.cs",
+              "RelativeToolTip": "PPTTranslator\\Infrastructure\\Configuration\\AppConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:16:35.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PptTranslator.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\PptTranslator.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.cs [Design]",
+              "RelativeToolTip": "PPTTranslator\\PptTranslator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:19:08.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Program.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Program.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Program.cs",
+              "RelativeToolTip": "PPTTranslator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:17:09.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PptDocumentReader.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentReader.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentReader.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentReader.cs",
+              "RelativeToolTip": "PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentReader.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:26:13.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoggerService.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Logging\\LoggerService.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Infrastructure\\Logging\\LoggerService.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Logging\\LoggerService.cs",
+              "RelativeToolTip": "PPTTranslator\\Infrastructure\\Logging\\LoggerService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:17:07.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TranslationManager.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\TranslationManager.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Services\\TranslationManager.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\TranslationManager.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Services\\TranslationManager.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAADwv3UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:18:32.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpenAITranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\OpenAITranslationService.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Services\\OpenAITranslationService.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\OpenAITranslationService.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Services\\OpenAITranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAvwA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:16:43.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeepLTranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\DeepLTranslationService.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Services\\DeepLTranslationService.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\DeepLTranslationService.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Services\\DeepLTranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:17:46.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PptDocumentWriter.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentWriter.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentWriter.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentWriter.cs",
+              "RelativeToolTip": "PPTTranslator\\Infrastructure\\PowerPoint\\PptDocumentWriter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:26:18.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PptTranslator.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\PptTranslator.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.cs",
+              "RelativeToolTip": "PPTTranslator\\PptTranslator.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:21:00.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITranslationService.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\ITranslationService.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Core\\Services\\ITranslationService.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Core\\Services\\ITranslationService.cs",
+              "RelativeToolTip": "PPTTranslator\\Core\\Services\\ITranslationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:16:41.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PptTranslator.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.Designer.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\PptTranslator.Designer.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\PptTranslator.Designer.cs",
+              "RelativeToolTip": "PPTTranslator\\PptTranslator.Designer.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAmwKMAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T10:15:38.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConfigurationService.cs",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Configuration\\ConfigurationService.cs",
+              "RelativeDocumentMoniker": "PPTTranslator\\Infrastructure\\Configuration\\ConfigurationService.cs",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\Infrastructure\\Configuration\\ConfigurationService.cs",
+              "RelativeToolTip": "PPTTranslator\\Infrastructure\\Configuration\\ConfigurationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T09:17:00.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\App.config",
+              "RelativeDocumentMoniker": "PPTTranslator\\App.config",
+              "ToolTip": "C:\\Users\\NTQ\\Desktop\\PPTTranslator\\PPTTranslator\\PPTTranslator\\App.config",
+              "RelativeToolTip": "PPTTranslator\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-11-12T09:13:39.31Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
